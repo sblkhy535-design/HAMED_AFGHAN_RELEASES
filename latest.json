@@ -1,8 +1,8 @@
 {
-  "version": "3.0.2",
-  "versionCode": 30002,
+  "version": "3.0.3",
+  "versionCode": 30003,
   "apk_url": "https://raw.githubusercontent.com/sblkhy535-design/HAMED_AFGHAN_RELEASES/main/hamedafghan-latest.apk",
-  "apk_sha256": "4fa8121b710c51dddf3a2e35b89a79a44a3c4d07d89cc920a4f93bb2702bbeaf",
-  "release_notes": "HAMED AFGHAN CDR ANALYZER 3.0.2 - update diagnostic build",
-  "published_at": "2026-12-23T06:19:49Z"
+  "apk_sha256": "72e38b162c590856e4eee43d5b5d606a9c0c19277a78ea37bda5303ddab14979",
+  "release_notes": "HAMED AFGHAN CDR ANALYZER 3.0.3 - compact update panel and error diagnostics",
+  "published_at": "2026-12-23T07:11:28Z"
 }
