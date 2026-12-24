@@ -1,8 +1,8 @@
 {
-  "version": "3.0.6",
-  "versionCode": 30006,
+  "version": "3.0.7",
+  "versionCode": 30007,
   "apk_url": "https://raw.githubusercontent.com/sblkhy535-design/HAMED_AFGHAN_RELEASES/main/hamedafghan-latest.apk",
-  "apk_sha256": "9626303824f336ec350764354ff13f823b863bcf38936f8e574757f2d39fbc7d",
-  "release_notes": "HAMED AFGHAN CDR ANALYZER 3.0.6 - Mobile UI and translation improvements",
-  "published_at": "2026-12-24T16:21:35Z"
+  "apk_sha256": "bc51e0b3a34b4e9b2703476afbe71c0647db1caf06b6c5245876b29a1ce54d4c",
+  "release_notes": "HAMED AFGHAN CDR ANALYZER 3.0.7 - Date/time parsing and mobile results improvements",
+  "published_at": "2026-12-24T17:52:43Z"
 }
