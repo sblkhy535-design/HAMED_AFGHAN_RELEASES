@@ -1,8 +1,8 @@
 {
-  "version": "3.0.5",
-  "versionCode": 30005,
+  "version": "3.0.6",
+  "versionCode": 30006,
   "apk_url": "https://raw.githubusercontent.com/sblkhy535-design/HAMED_AFGHAN_RELEASES/main/hamedafghan-latest.apk",
-  "apk_sha256": "3b42c6842840024c214c67704dea743d982de341be06602aec3485555aef0794",
-  "release_notes": "HAMED AFGHAN CDR ANALYZER 3.0.5 - SSL certificate verification fix",
-  "published_at": "2026-12-23T10:30:21Z"
+  "apk_sha256": "46c0877c4329875301aafc6326679cd7a299eaac1e17ba7921989d4062a64e97",
+  "release_notes": "HAMED AFGHAN CDR ANALYZER 3.0.6 - Mobile UI and translation improvements",
+  "published_at": "2026-12-24T12:08:38Z"
 }
