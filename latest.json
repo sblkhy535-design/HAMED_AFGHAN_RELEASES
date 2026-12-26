@@ -1,8 +1,8 @@
 {
-  "version": "3.0.9",
-  "versionCode": 30009,
+  "version": "3.1.0",
+  "versionCode": 30100,
   "apk_url": "https://raw.githubusercontent.com/sblkhy535-design/HAMED_AFGHAN_RELEASES/main/hamedafghan-latest.apk",
-  "apk_sha256": "62c0f8967777c6dfa215cc45e7275e789bcda60783fc88d13c012bffb5889fae",
-  "release_notes": "HAMED AFGHAN CDR ANALYZER 3.0.9 - Activity time range and compact mobile reports",
-  "published_at": "2026-12-25T16:00:15Z"
+  "apk_sha256": "3d5c9827bd1c6db100631f73b6861a3de6a5ca4c48dc8d621689e020a3bfe938",
+  "release_notes": "HAMED AFGHAN CDR ANALYZER 3.1.0 - Call duration reports and contact activity details",
+  "published_at": "2026-12-26T16:28:24Z"
 }
