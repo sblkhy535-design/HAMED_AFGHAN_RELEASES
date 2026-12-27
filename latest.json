@@ -1,8 +1,8 @@
 {
-  "version": "3.1.1",
-  "versionCode": 30101,
+  "version": "3.1.2",
+  "versionCode": 30102,
   "apk_url": "https://raw.githubusercontent.com/sblkhy535-design/HAMED_AFGHAN_RELEASES/main/hamedafghan-latest.apk",
-  "apk_sha256": "f1e33a6b340ae11826c4cd7f7d262ad736c109e7c4e8621fb56a75a1afa51568",
-  "release_notes": "HAMED AFGHAN CDR ANALYZER 3.1.1 - Unified top four contacts and detailed call records",
-  "published_at": "2026-12-27T15:41:40Z"
+  "apk_sha256": "7f67631d84743de6ca88d6cb183f3bf9bbe2330545e5d6a50d97602536c0db49",
+  "release_notes": "HAMED AFGHAN CDR ANALYZER 3.1.2 - Fixed single-file top four contacts report",
+  "published_at": "2026-12-27T16:58:51Z"
 }
