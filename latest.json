@@ -1,8 +1,8 @@
 {
-  "version": "3.1.5",
-  "versionCode": 30105,
+  "version": "3.1.6",
+  "versionCode": 30106,
   "apk_url": "https://raw.githubusercontent.com/sblkhy535-design/HAMED_AFGHAN_RELEASES/main/hamedafghan-latest.apk",
-  "apk_sha256": "f8c2e846d5ba67f31837d16a23c0ed62e5aa23e68205222d198784981c4d7bdc",
-  "release_notes": "HAMED AFGHAN CDR ANALYZER 3.1.5 - Show only the two most-used antennas",
-  "published_at": "2026-12-29T08:54:39Z"
+  "apk_sha256": "e927e49de0be9c0d12a286083ba7ac4b650453e52569eb91377a598f1011a741",
+  "release_notes": "HAMED AFGHAN CDR ANALYZER 3.1.6 - Metadata verification and improvements",
+  "published_at": "2026-12-30T23:38:49Z"
 }
