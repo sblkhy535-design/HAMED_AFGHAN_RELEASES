@@ -1,8 +1,8 @@
 {
-  "version": "3.1.6",
-  "versionCode": 30106,
+  "version": "3.1.7",
+  "versionCode": 30107,
   "apk_url": "https://raw.githubusercontent.com/sblkhy535-design/HAMED_AFGHAN_RELEASES/main/hamedafghan-latest.apk",
-  "apk_sha256": "e927e49de0be9c0d12a286083ba7ac4b650453e52569eb91377a598f1011a741",
-  "release_notes": "HAMED AFGHAN CDR ANALYZER 3.1.6 - Metadata verification and improvements",
-  "published_at": "2026-12-30T23:38:49Z"
+  "apk_sha256": "5c5b2eb0f8928ba1ca9526777131625b1758b0a202bdfd69058946e7e2a0aa0a",
+  "release_notes": "HAMED AFGHAN CDR ANALYZER 3.1.7 - Metadata verification and improvements",
+  "published_at": "2026-12-31T03:09:39Z"
 }
